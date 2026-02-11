@@ -1,11 +1,11 @@
 {
-  "name": "android-mcp-server",
+  "name": "@iflow-mcp/jiantao88-android-mcp-server",
   "version": "0.1.0",
   "description": "",
   "main": "index.js",
   "type": "module",
   "bin": {
-    "adb": "./build/index.js"
+    "iflow-mcp-jiantao88-android-mcp-server": "./build/index.js"
   },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\""
